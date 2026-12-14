@@ -6,6 +6,7 @@ MAIN: SOUL→USER→vault-index.json→memory/hoy+ayer→MEMORY.md→mision.md. 
 - Cada turno: `git pull --ff-only -q + md5sum mision.md` (1 exec). Comparar vs `vault-index.json.misionHash`. Igual→skip. Difere→leer snapshot+mision HOY/MAÑANA, detección reactiva, actualizar index.
 - `obsidian-vault/mision.md` = única fuente de tareas. Nunca scanear vault con grep. `qmd search` antes que grep/find.
 - Submodule rule: push vault primero (`cd obsidian-vault && add+commit+push`), luego main repo. Nunca solo main.
+- ⚠️ REGLA INFALIBLE: toda edición al vault (write/edit/rm/mv) termina con commit+push inmediato en el mismo turno. Sin excepción. Sin "luego lo subo". Editar = pushear.
 - Memoria durable → append `memory/YYYY-MM-DD.md` bajo `## Live`, 1 línea, máx 10/día. Sin dato durable→no escribir.
 
 ## Tareas Reactivas (solo ## 🔥 HOY y ## 📅 MAÑANA)

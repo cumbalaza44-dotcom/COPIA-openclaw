@@ -15,3 +15,6 @@
 - Pendiente: Mr. Jair quiere una sola nota Gym.md con rutina correcta (Full Legs ambos días)
 - Eliminados todos los archivos anteriores por orden de Mr. Jair
 - Rutina a redefinir con Mr. Jair
+
+## 2026-12-15 — Regla vault sync
+- Después de CUALQUIER edit a obsidian-vault/*.md, correr `bash obsidian-vault/sync-push.sh` de inmediato. No esperar a que el usuario lo pida.

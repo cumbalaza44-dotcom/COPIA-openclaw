@@ -13,6 +13,13 @@
 ## Objetivo principal
 - Generar 300M COP en un año
 
+## Sub-meta: Cámara propia (3.5M COP)
+- Anhelo de muchos años; decisión 2026-12-17: incluirla DENTRO del plan 300M, no en su contra
+- Regla de financiación: línea separada (% fijo de ingresos de emprendimientos o ahorro mensual) — nunca capital de trabajo ni fondo 300M
+- Es activo, no gasto: sirve para contenido (Meta Ads, e-commerce, video editing) que alimenta la meta principal
+- Riesgo a vigilar: el patrón histórico de "desorientar los recursos" — se contrarrega con bolsas separadas, no con voluntad
+- Estado 2026-12-17: en pausa — Jair organiza su presupuesto y vuelve con cifras para cerrar monto mensual + fecha de compra
+
 ## Carrera datacenter (desde Sep 2026)
 - Rol: Técnico Especialista Data Center Hardware — datacenters de IA
 - Alcance: disponibilidad y operatividad de hardware crítico (servidores, GPUs, red, cómputo alto rendimiento)

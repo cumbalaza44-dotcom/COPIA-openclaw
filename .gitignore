@@ -1,1 +1,3 @@
 media/inbound/openclaw-staged-*
+.venv-coqui/
+archive/
